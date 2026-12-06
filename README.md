@@ -15,12 +15,12 @@
 
 ## About
 
-I'm Ayman Chowdhury, a Software Engineering undergrad at [SUST](https://www.sust.edu) (2023–2027). I build full-stack web apps and AI-assisted tools, mostly with React, Next.js, Node.js, Python and SQL. Lately I've been working with LLM agents (ReAct) and RAG-style data flows.
-
-Alongside coursework I do competitive programming and enter hackathons with my team — 2x national finalist in Agentic AI hackathons.
+I'm Ayman Chowdhury, a Software Engineering undergrad at [SUST](https://www.sust.edu) (2023–2027). 
+Alongside coursework I do competitive programming and enter hackathons with my team .. 
+- 3x national finalist in Agentic AI hackathons. 1x National Inter University AI-Builders Hackathon Champion
 
 - 🌏 Noakhali, Bangladesh
-- 🤖 Currently exploring: LLM agents, RAG pipelines, vector databases
+- 🤖 Currently exploring: LLM agents, RAG pipelines, vector databases, AI Workflows
 - 💼 Looking for internships in full-stack development or AI-focused roles
 - 📫 aaymanchowdhury@gmail.com
 - 🏏 Before engineering: trained at BKSP and played BCB age-group cricket (U-14, U-16) for Chattogram Division and Noakhali District
@@ -37,7 +37,7 @@ Alongside coursework I do competitive programming and enter hackathons with my t
 - Solved **1200+ problems** across Codeforces, LeetCode, CodeChef and AtCoder
 - **Pupil** on Codeforces (max rating: 1253)
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack and Interests
 
 **Languages:**
 
